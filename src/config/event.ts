@@ -172,32 +172,44 @@ export const eventConfig: EventConfig = {
   },
   giftNote:
     'Your presence is the most precious gift. Should you wish to bless our little sweetheart, a contribution to her savings would be truly appreciated.',
-  // To add more photos: drop the file into `public/images/` and add an entry below.
+  // To add more photos: drop the file into `public/images/gallery/` and add an entry below.
   // Keep width/height in sync with the actual image so the masonry layout stays accurate.
   gallery: [
     {
-      src: publicAsset('images/p-1.png'),
-      alt: 'Luhan Amari in a lavender outfit, sitting beside a teddy bear in a pastel candy setting',
-      width: 1199,
-      height: 1312,
+      src: publicAsset('images/gallery/1.png'),
+      alt: 'Luhan Amari wearing a red bow as her parents kiss her cheeks',
+      width: 1536,
+      height: 1024,
     },
     {
-      src: publicAsset('images/p-2.png'),
-      alt: 'Luhan Amari wearing a lavender bow and leaning on a pink and white cushion',
-      width: 1086,
-      height: 1448,
+      src: publicAsset('images/gallery/2.png'),
+      alt: 'Luhan Amari reaching out while her parents smile at the camera',
+      width: 1536,
+      height: 1024,
     },
     {
-      src: publicAsset('images/p-3.png'),
-      alt: 'Luhan Amari smiling and hugging a teddy bear in a pastel candy setting',
-      width: 1199,
-      height: 1312,
+      src: publicAsset('images/gallery/3.png'),
+      alt: 'Luhan Amari sitting beside her mother as her father leans in behind them',
+      width: 1536,
+      height: 1024,
     },
     {
-      src: publicAsset('images/p-4.png'),
-      alt: 'Luhan Amari smiling while crawling on a pink rug in a lavender outfit',
-      width: 1199,
-      height: 1312,
+      src: publicAsset('images/gallery/4.png'),
+      alt: 'Luhan Amari facing the camera while both parents look at her',
+      width: 1536,
+      height: 1024,
+    },
+    {
+      src: publicAsset('images/gallery/5.png'),
+      alt: 'Luhan Amari held up by her father with her mother standing beside them',
+      width: 1536,
+      height: 1024,
+    },
+    {
+      src: publicAsset('images/gallery/6.png'),
+      alt: 'Close-up of Luhan Amari in red with a matching bow, looking at the camera between her parents',
+      width: 1448,
+      height: 1086,
     },
   ],
   music: {
