@@ -123,7 +123,7 @@ export const eventConfig: EventConfig = {
       height: 1448,
     },
   },
-  hosts: 'Mama & Papa',
+  hosts: 'Papa & Mama',
   hashtag: '#LuhanAmariTurns1',
   schedule: {
     start: '2026-12-30T15:00:00+08:00',
